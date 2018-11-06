@@ -3,6 +3,9 @@
 
 <img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-avatar-r.png" align="right" width="150" />
 
+> [Click here to browse the layout files](https://github.com/hodgef/simple-keyboard-layouts/tree/master/src/lib/layouts)
+
+
 * Arabic
 * Chinese
 * French
