@@ -21,7 +21,7 @@
 
 ## How to add a new layout?
 
-1. Create a your layout file in `src/lib/layouts`
+1. Create your layout file in `src/lib/layouts`
 2. Import it in `src/lib/components/Layouts.js`.
 3. Make a [Pull Request](https://github.com/hodgef/simple-keyboard-layouts/pulls)
 
