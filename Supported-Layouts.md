@@ -11,10 +11,10 @@
 * Japanese
 * Korean
 * Russian
-* Sindhi (by @salman 65)
+* Sindhi (by @salman65)
 * Spanish
 * Thai
-* Urdu (by @salman 65)
+* Urdu (by @salman65)
 
 ## How to add a new layout?
 
