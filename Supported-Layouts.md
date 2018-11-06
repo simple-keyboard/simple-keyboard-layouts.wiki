@@ -1,6 +1,7 @@
-<img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-avatar-r.png" align="right" width="150" />
 
 ## Languages
+
+<img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-avatar-r.png" align="right" width="150" />
 
 * Arabic
 * Chinese
