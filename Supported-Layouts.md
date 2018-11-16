@@ -12,6 +12,7 @@
 * French
 * German
 * Hindi
+* Italian
 * Japanese
 * Korean
 * Russian
