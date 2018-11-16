@@ -8,6 +8,7 @@
 
 * Arabic
 * Chinese
+* English
 * French
 * German
 * Hindi
