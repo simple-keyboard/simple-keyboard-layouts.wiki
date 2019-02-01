@@ -8,6 +8,7 @@
 
 * Arabic
 * Chinese
+* Czech - **[@slavabogov](https://github.com/slavabogov)**
 * English
 * French
 * German
