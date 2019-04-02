@@ -8,7 +8,7 @@
 
 * Arabic
 * Chinese
-* Czech - **[@slavabogov](https://github.com/slavabogov)**
+* Czech (**[Dmitry Dalimov](https://github.com/slavabogov)**)
 * English
 * French
 * German
@@ -17,10 +17,11 @@
 * Japanese
 * Korean
 * Russian
-* Sindhi - **[@salman65](https://github.com/salman65)**
+* Sindhi (**[Salman Sattar](https://github.com/salman65)**)
 * Spanish
 * Thai
-* Urdu - **[@salman65](https://github.com/salman65)**
+* Turkish (**[Caglar Turali](https://github.com/caglarturali)**)
+* Urdu (**[Salman Sattar](https://github.com/salman65)**)
 
 ## How to add a new layout?
 
