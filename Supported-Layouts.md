@@ -7,6 +7,7 @@
 
 
 * Arabic
+* Burmese (**[U Kyi Win](https://github.com/ukyiwin)**)
 * Chinese
 * Czech (**[Dmitry Dalimov](https://github.com/slavabogov)**)
 * English
