@@ -1,3 +1,3 @@
 Welcome to simple-keyboard-layouts.
 
-To see the available Layouts, check out the [Supported Layouts](https://github.com/hodgef/simple-keyboard-layouts/wiki/Supported-Layouts) section.
+To contribute your own layout to this project, check out the [Adding a Layouts](https://github.com/hodgef/simple-keyboard-layouts/wiki/Adding-a-Layout) section.
