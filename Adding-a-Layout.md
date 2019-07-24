@@ -44,6 +44,7 @@ export default french;
 * Hindi
 * Italian
 * Japanese
+* Kannada (**[yogishp](https://github.com/yogishp)**)
 * Korean
 * Russian
 * Sindhi (**[Salman Sattar](https://github.com/salman65)**)
