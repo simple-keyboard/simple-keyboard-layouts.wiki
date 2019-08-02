@@ -30,25 +30,4 @@ export default french;
 ```
 
 ## Supported Layouts
-
-> [Click here to browse the layout files](https://github.com/hodgef/simple-keyboard-layouts/tree/master/src/lib/layouts)
-
-* Arabic
-* Burmese (**[U Kyi Win](https://github.com/ukyiwin)**)
-* Chinese
-* Czech (**[Dmitry Dalimov](https://github.com/slavabogov)**)
-* English
-* French
-* Georgian (**[e404r](https://github.com/e404r)**)
-* German
-* Hindi
-* Italian
-* Japanese
-* Kannada (**[yogishp](https://github.com/yogishp)**)
-* Korean
-* Russian
-* Sindhi (**[Salman Sattar](https://github.com/salman65)**)
-* Spanish
-* Thai
-* Turkish (**[Caglar Turali](https://github.com/caglarturali)**)
-* Urdu (**[Salman Sattar](https://github.com/salman65)**)
+https://github.com/hodgef/simple-keyboard-layouts#-supported-layouts
