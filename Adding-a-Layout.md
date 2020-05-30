@@ -31,6 +31,7 @@ export default french;
 - Keep layouts up to 5 rows max.
 - Add up to two layouts (default, shift)
 - Avoid adding keys after the space button
+- [Test your proposed layout here](https://codesandbox.io/s/zealous-hellman-m1s66?file=/src/index.js) before submitting
 
 ## Supported Layouts
 https://github.com/hodgef/simple-keyboard-layouts#-supported-layouts
