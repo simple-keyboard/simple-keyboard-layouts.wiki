@@ -1,5 +1,3 @@
-<img src="https://franciscohodge.com/project-pages/simple-keyboard/images/simplekeyboard-avatar-r.png" align="right" width="150" />
-
 ## How to add a new layout?
 
 1. Create your layout file in `src/lib/layouts`
@@ -28,6 +26,11 @@ const french = {
 
 export default french;
 ```
+
+## Please don't forget to...
+- Keep layouts up to 5 rows max.
+- Add up to two layouts (default, shift)
+- Avoid adding keys after the space button
 
 ## Supported Layouts
 https://github.com/hodgef/simple-keyboard-layouts#-supported-layouts
