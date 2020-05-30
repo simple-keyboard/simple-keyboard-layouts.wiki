@@ -27,7 +27,7 @@ const french = {
 export default french;
 ```
 
-## Please don't forget to...
+## Please make sure to...
 - Keep layouts up to 5 rows max.
 - Add up to two layouts (default, shift)
 - Avoid adding keys after the space button
