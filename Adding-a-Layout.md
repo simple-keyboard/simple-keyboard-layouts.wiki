@@ -34,7 +34,7 @@ export default <LayoutItem>{
 
 ## Please make sure to...
 - Keep layouts up to 5 rows max.
-- Add up to two layouts (default, shift)
+- Add only two layouts entries (default, shift)
 - Avoid editing the last row (for consistency with other layouts).
 - [Test your proposed layout here](https://codesandbox.io/s/zealous-hellman-m1s66?file=/src/index.js) before submitting
 
