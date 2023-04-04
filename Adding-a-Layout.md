@@ -36,6 +36,7 @@ export default <LayoutItem>{
 - Keep layouts up to 5 rows max.
 - Add only two layouts entries (default, shift)
 - Avoid editing the last row (for consistency with other layouts).
+- **Ensure that the `default` and `shift` layout have the same number of keys.**
 - [Test your proposed layout here](https://codesandbox.io/s/zealous-hellman-m1s66?file=/src/index.js) before submitting
 
 ## Supported Layouts
